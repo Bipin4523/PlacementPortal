@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Placement Portal
 
 A simple Java Swing desktop application for a Placement Preparation Portal.
@@ -10,3 +11,7 @@ A simple Java Swing desktop application for a Placement Preparation Portal.
 ## Setup
 1. Update your database password in `src/placementportal/database/DatabaseConnection.java`.
 2. Run the application using `run.bat`.
+=======
+# PlacementPortal
+This is a Portal where Recruiter can hire the Students.
+>>>>>>> 02769e0fd6c7625512ccae17be9313b22bca53e2
